@@ -1,0 +1,28 @@
+whydra-h2-export — содержимое архива
+
+README.md
+example_pipeline.py
+MANIFEST.txt
+
+docs/
+  INTEGRATION.md    — порядок переноса в whydra
+  COMPONENTS.md     — принципы и константы
+
+components/
+  01_em_maxdet.py
+  02_bridges_pc.py
+  03_grasp_sem_bic.py
+  04_c1_never_together.py
+  05_h2_tiers_meek.py
+  06_h2_facade.py
+
+nir_reference/      — эталонный код НИР (минимальный набор)
+  best_c1_h2.py, bridges2.py, bridges3.py, bridges18.py, bridges19.py
+  kernel_merge.py, baseline_bench.py, bench_eval.py, bench_gen.py
+  metrics17.py, nir_merge.py, tetrad_new.py
+  run_h10.py, run_h11.py, run_h12.py, run_h13.py, run_h23.py
+  c1_parts_only.py  (урезанный c1_parts без тяжёлых импортов run_h23)
+  exp8_features.py, exp7_diag.py, exp9_calib.py, run_bench.py
+  результаты этапа 9/calib.json
+  результаты этапа 10/models.pkl
+  результаты этапа 13/models.pkl  (модель C1)

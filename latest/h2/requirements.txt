@@ -1,0 +1,10 @@
+# Эталонный прогон example_pipeline.py (версии как на Пульсе при сборке архива)
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+scikit-learn>=1.3
+networkx>=3.0
+whydra>=0.1.1
+
+# Опционально: GRaSP через JVM
+# causal-cmd 7.6.10 → TETRAD_LIB, Java 25 (см. nir_reference/tetrad_new.py)
