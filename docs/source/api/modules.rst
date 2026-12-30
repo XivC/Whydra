@@ -18,13 +18,26 @@ layout.
 Algorithms
 ----------
 
+Multisite Search
+~~~~~~~~~~~~~~~~
+
+.. py:class:: whydra.algorithms.multisite.H2Search(c1_classifier=None, tau=0.6, prune=True, seed=0)
+
+   Object-oriented H² interface. Call ``run(datasets, variables, design=...)``.
+   The optional C1 classifier is used only on the C1 fallback path.
+
+.. py:function:: whydra.algorithms.multisite.h2_search(datasets, variables, **kwargs)
+
+   Convenience facade for :class:`whydra.algorithms.multisite.H2Search`.
+   See :ref:`multisite` for designs, assumptions, parameters, and output metadata.
+
+Standalone Algorithm Factory
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
 .. toctree::
    :maxdepth: 1
 
    generated/whydra.algorithms.wrappers.run_standalone_algorithm
-
-Algorithm Factory
-~~~~~~~~~~~~~~~~~
 
 .. py:module:: whydra
 

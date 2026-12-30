@@ -64,6 +64,18 @@ covariance matrix and sample size.
 [Whydra implementation](../whydra/algorithms/score_based/grasp.py) &middot;
 [GRaSP paper](https://proceedings.mlr.press/v180/lam22a.html)
 
+### H² and C1
+
+The H² implementation adapts the authors' research code for EM covariance
+completion, bridge construction, and tier-based graph assembly. Whydra
+removes research runners, JVM calls, and result-file handling, and uses the
+native covariance-based GRaSP implementation. C1 accepts an optional
+caller-supplied classifier through a generic ``predict_proba`` interface.
+
+[Whydra implementation](../whydra/algorithms/multisite/h2.py) &middot;
+[GRaSP paper](https://proceedings.mlr.press/v180/lam22a.html) &middot;
+[Meek orientation rules](https://proceedings.mlr.press/v33/meek95.html)
+
 ### SCMGen numerical functions
 
 `truth.py` contains the coefficients and implementation of Wichura's
